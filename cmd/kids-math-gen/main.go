@@ -14,9 +14,13 @@ func main() {
 	flag.Parse()
 
 	var seedPtr *int
-	if *seed != 0 { seedPtr = seed }
+	if *seed != 0 {
+		seedPtr = seed
+	}
 	var opVal kidsmath.Operation
-	if *op != "" { opVal = kidsmath.Operation(*op) }
+	if *op != "" {
+		opVal = kidsmath.Operation(*op)
+	}
 
 	q := kidsmath.GenerateQuestion(kidsmath.Options{Grade: kidsmath.Grade(*grade), Operation: opVal, Difficulty: kidsmath.Difficulty(*diff), Seed: seedPtr})
 	fmt.Println(q.Text, "→", q.Answer)

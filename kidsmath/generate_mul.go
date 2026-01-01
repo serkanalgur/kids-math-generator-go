@@ -20,7 +20,9 @@ func generateMulQuestion(grade Grade, difficulty Difficulty, rng RNG) Question {
 		}
 		a = rng.RandInt(1, maxA)
 		b = rng.RandInt(1, int(12*mods.Scale))
-		if b < 1 { b = 1 }
+		if b < 1 {
+			b = 1
+		}
 	}
 
 	text := fmt.Sprintf("%d × %d = ?", a, b)

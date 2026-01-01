@@ -1,5 +1,7 @@
 # kids-math-generator-go
 
+[![Go Reference](https://pkg.go.dev/badge/github.com/serkanalgur/kids-math-generator-go.svg)](https://pkg.go.dev/github.com/serkanalgur/kids-math-generator-go) [![Go Report Card](https://goreportcard.com/badge/github.com/serkanalgur/kids-math-generator-go)](https://goreportcard.com/report/github.com/serkanalgur/kids-math-generator-go)
+
 A Go port of the `kids-math-generator` TypeScript package to generate math questions for grades 1–6.
 
 Features

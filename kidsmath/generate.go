@@ -3,7 +3,9 @@ package kidsmath
 func GenerateQuestion(opts Options) Question {
 	grade := opts.Grade
 	difficulty := opts.Difficulty
-	if difficulty == "" { difficulty = DifficultyEasy }
+	if difficulty == "" {
+		difficulty = DifficultyEasy
+	}
 	rng := MakeRng(opts.Seed)
 	mods := GetDifficultyModifiers(difficulty)
 

@@ -30,26 +30,26 @@ const (
 type Difficulty string
 
 const (
-	DifficultyEasy    Difficulty = "easy"
-	DifficultyMedium  Difficulty = "medium"
-	DifficultyHard    Difficulty = "hard"
+	DifficultyEasy     Difficulty = "easy"
+	DifficultyMedium   Difficulty = "medium"
+	DifficultyHard     Difficulty = "hard"
 	DifficultyVeryHard Difficulty = "veryHard"
 )
 
 // Question holds a generated question
 type Question struct {
-	Text      string      `json:"text"`
-	Answer    int         `json:"answer"`
-	Operation Operation   `json:"operation"`
-	Operands  []int       `json:"operands"`
-	Grade     Grade       `json:"grade"`
+	Text       string     `json:"text"`
+	Answer     int        `json:"answer"`
+	Operation  Operation  `json:"operation"`
+	Operands   []int      `json:"operands"`
+	Grade      Grade      `json:"grade"`
 	Difficulty Difficulty `json:"difficulty"`
 }
 
 // Options for GenerateQuestion
 type Options struct {
-	Grade     Grade
-	Operation Operation    // optional: empty means pick one
-	Difficulty Difficulty  // optional: defaults to easy
-	Seed      *int         // optional
+	Grade      Grade
+	Operation  Operation  // optional: empty means pick one
+	Difficulty Difficulty // optional: defaults to easy
+	Seed       *int       // optional
 }

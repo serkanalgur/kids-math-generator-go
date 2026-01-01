@@ -17,11 +17,15 @@ func generateDivQuestion(grade Grade, difficulty Difficulty, rng RNG) Question {
 	}
 
 	maxDivisor := int(float64(max) * mods.Scale * 0.01)
-	if maxDivisor < 1 { maxDivisor = 1 }
+	if maxDivisor < 1 {
+		maxDivisor = 1
+	}
 	divisor := rng.RandInt(1, maxDivisor)
 
 	quotient := rng.RandInt(0, int(float64(max)*mods.Scale*0.01))
-	if quotient < 0 { quotient = 0 }
+	if quotient < 0 {
+		quotient = 0
+	}
 	dividend := divisor * quotient
 
 	if mods.AllowRemainder {

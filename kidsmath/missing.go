@@ -29,7 +29,9 @@ func MakeMissingOperandQuestion(q Question, rng RNG) Question {
 
 	// For mixed or other forms, try to replace one operand token in text
 	operandStrs := make([]string, len(q.Operands))
-	for i, n := range q.Operands { operandStrs[i] = fmt.Sprintf("%d", n) }
+	for i, n := range q.Operands {
+		operandStrs[i] = fmt.Sprintf("%d", n)
+	}
 	idx := rng.RandInt(0, max(0, len(operandStrs)-1))
 	target := operandStrs[idx]
 	escaped := regexp.QuoteMeta(target)
@@ -45,11 +47,18 @@ func MakeMissingOperandQuestion(q Question, rng RNG) Question {
 	return newQ
 }
 
-func max(a, b int) int { if a > b { return a } ; return b }
+func max(a, b int) int {
+	if a > b {
+		return a
+	}
+	return b
+}
 
 func replaceFirst(s, old, new string) string {
 	i := regexp.MustCompile(old).FindStringIndex(s)
-	if i == nil { return s }
+	if i == nil {
+		return s
+	}
 	return s[:i[0]] + new + s[i[1]:]
 }
 

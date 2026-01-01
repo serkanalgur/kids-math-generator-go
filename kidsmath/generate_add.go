@@ -13,7 +13,7 @@ func generateAddQuestion(grade Grade, difficulty Difficulty, rng RNG) Question {
 	if scaled < min {
 		scaled = min
 	}
-	
+
 	a := rng.RandInt(min, scaled)
 	b := rng.RandInt(min, scaled)
 	if !mods.AllowCarry {
